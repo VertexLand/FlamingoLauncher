@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>Flamingo Launcher</AssemblyName>
+    <RootNamespace>FlamingoLauncher</RootNamespace>
+    <ApplicationIcon>assets\flamingo.ico</ApplicationIcon>
+    <AssemblyTitle>Flamingo Launcher</AssemblyTitle>
+    <Product>Flamingo Launcher</Product>
+    <Company>VertexLand</Company>
+    <Version>1.0.0</Version>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="Data\runners.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+    <Resource Include="assets\logo.png" />
+    <Resource Include="assets\flamingo.ico" />
+  </ItemGroup>
+
+</Project>
