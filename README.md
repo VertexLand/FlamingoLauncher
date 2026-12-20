@@ -528,9 +528,10 @@ Flamingo Launcher è un'applicazione nativa per Windows che riunisce l'intero ci
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="200" />
 </a>
 
-[⬆ Torna su](#top)
+
 ## Disclaimer
 
-> **Warning**
->
 > Flamingo Launcher is an independent open-source project and has no affiliation, association, authorization, endorsement, or connection whatsoever with Grand Theft Auto (GTA), Rockstar Games, Take-Two Interactive, Microsoft, Xbox, or any game publisher or platform holder. It is also not affiliated with the developers of XCL, Palmwave, Bathyal, Darner, CGBJ, ReVIctory, Leila, VIctory-SandBar, Portwatch VI, or any other runner or port project referenced by the launcher. Those projects are developed separately under their own licenses. Flamingo Launcher does not include, download, or distribute games, game keys, console SDK files, or any proprietary content. Use of pirated or leaked content is not supported.
+>
+> 
+[⬆ Torna su](#top)
