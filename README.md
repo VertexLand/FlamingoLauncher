@@ -9,7 +9,6 @@
 
 <div align="center">
 
-<img src="src/FlamingoLauncher/assets/logo.png" alt="Flamingo Launcher" width="180"/>
 
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](#system-requirements)
@@ -18,6 +17,10 @@
 [![Status](https://img.shields.io/badge/Status-Experimental-orange)](https://github.com/VertexLand/FlamingoLauncher)
 
 <br/>
+<div align="center">
+
+<img src="src/FlamingoLauncher/assets/logo.png" alt="Flamingo Launcher" width="180"/>
+<div align="center">
 
 <a href="https://buymeacoffee.com/flamingovi">
   <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me a Coffee" width="240" />
