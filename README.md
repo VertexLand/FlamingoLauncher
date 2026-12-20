@@ -3,6 +3,7 @@
 # Flamingo Launcher
 
 <div align="center">
+<img src="./banner.png" alt="Flamingo Launcher" width="180"/>
 
 <img src="src/FlamingoLauncher/assets/logo.png" alt="Flamingo Launcher" width="180"/>
 
