@@ -1,12 +1,15 @@
 <a id="top"></a>
 
-# Flamingo Launcher
+# Flamingo Launcher VI
+**A native Windows launcher for installing, configuring, building, updating, and running Xbox compatibility runners.**
+
+<div align="center">
+
+<img src="./banner.png" alt="Flamingo Launcher" width="666"/>
 
 <div align="center">
 
 <img src="src/FlamingoLauncher/assets/logo.png" alt="Flamingo Launcher" width="180"/>
-
-**A native Windows launcher for installing, configuring, building, updating, and running Xbox compatibility runners.**
 
 [![License](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Windows%2010%20%7C%2011-0078D6?logo=windows&logoColor=white)](#system-requirements)
@@ -21,7 +24,6 @@
 </a>
 
 </div>
-<img src="./banner.png" alt="Flamingo Launcher" width="1800"/>
 
 ---
 
